@@ -1,0 +1,8 @@
+python-dotenv
+pyyaml
+httpx
+pypdf
+groq
+sentence-transformers
+numpy
+streamlit

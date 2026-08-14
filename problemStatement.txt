@@ -1,0 +1,5 @@
+Every notes app fails the same way: you capture hundreds of notes, bookmarks, PDFs, and ideas — and then you never find them again. Information goes in, but nothing comes back out.
+
+Notes sit in folders nobody re-reads. Bookmarks pile up unread. Knowledge does not compound.
+
+SecondSelf is an end-to-end personal AI second brain: capture any note, link, or file; auto-classify with PARA; auto-link related notes; explore a live knowledge graph; ask questions in plain English and get answers synthesized from your own notes; deploy it on a public URL.
